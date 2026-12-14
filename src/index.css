@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-xxs: 540px;
+}
+
+.mapa-svg {
+  @apply w-full h-auto block;
+}
+
+.mapa-svg path {
+  @apply hover:!fill-gray-300 cursor-pointer fill-gray-300;
+}
+
+::-webkit-scrollbar {
+  background-color: inherit; /* Kolor tła scrollbara */
+}
+::-webkit-scrollbar-thumb {
+  background-color: #121826; /* Kolor suwaka */
+}
+.scrollable::-webkit-scrollbar-thumb {
+  background-color: #121826; /* Kolor suwaka */
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background-color: #e0e0e0;
+}
+input[type="range"] {
+  -webkit-appearance: none; /* Usuwa domyślny styl */
+  appearance: none;
+  width: 100%;
+  height: 10px; /* Wysokość paska */
+  background: #9ca3af;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Styl dla kuli w Chrome, Safari, Edge */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px; /* Zwiększa kulkę */
+  height: 20px;
+  background: #d32f2f;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Styl dla kuli w Firefox */
+input[type="range"]::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  background: #d32f2f;
+  border-radius: 50%;
+  cursor: pointer;
+}
+html {
+  width: auto;
+  height: 100%;
+  color: #121826;
+  background-color: #e0e0e0;
+  box-sizing: border-box;
+  border-color: #121826;
+}
+
+/*Set chart style*/
+.recharts-layer text {
+  fill: #121826;
+}
+.recharts-layer line {
+  stroke: #121826;
+}
+.recharts-cartesian-axis-line {
+  stroke: #121826;
+  stroke-width: 2;
+}
+.recharts-cartesian-grid line {
+  stroke: #121826;
+  stroke-width: 2;
+}
+
+/*Set dark mode chart style*/
+html.dark .recharts-layer text {
+  fill: #e0e0e0;
+}
+html.dark .recharts-layer line {
+  stroke: #e0e0e0;
+}
+html.dark .recharts-cartesian-axis-line {
+  stroke: #e0e0e0;
+  stroke-width: 2;
+}
+html.dark .recharts-cartesian-grid line {
+  stroke: #e0e0e0;
+  stroke-width: 2;
+}
+
+/*Set dark mode style*/
+
+html.dark {
+  color: #e0e0e0;
+  background-color: #121826;
+  border-color: #e0e0e0;
+}
+#chart_bg {
+  background-color: #e0e0e0 !important;
+}
+html.dark #chart_bg {
+  background-color: #121826 !important;
+}
+#menu_bg {
+  background-color: #e0e0e0;
+}
+html.dark #menu_bg {
+  background-color: #121826;
+  color: #e0e0e0;
+}
+
+html.dark #first_path,
+html.dark #second_path {
+  fill: #121826 !important; /* Jasny kolor w trybie ciemnym */
+}
+
+/*background color dla menu margin*/
+#menu_bg_margin {
+  background-color: #121826;
+}
+html.dark #menu_bg_margin {
+  background-color: #e0e0e0;
+}
+
+#first_path {
+  fill: #e0e0e0 !important;
+}
+
+#second_path {
+  fill: #e0e0e0 !important;
+}
+html {
+  box-sizing: border-box;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: 100%;
+  width: 100%;
+}
+#root {
+  height: 100%;
+  width: 100%;
+}
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}

@@ -1,0 +1,3 @@
+/api/r2/static/*
+  Content-Type image/svg+xml
+  Content-Encoding gzip
